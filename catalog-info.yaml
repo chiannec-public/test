@@ -1,0 +1,9 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: testiana
+spec:
+  type: service
+  lifecycle: experimental
+  owner: backstage/techdocs-core
+
